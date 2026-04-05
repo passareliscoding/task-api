@@ -1,0 +1,32 @@
+{
+  "name": "task-api",
+  "version": "1.0.0",
+  "description": "API REST de gerenciamento de tarefas",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
+    "test": "jest --coverage",
+    "lint": "eslint src/ tests/"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^6.3.3",
+    "eslint": "^8.57.0",
+    "nodemon": "^3.0.2"
+  },
+  "jest": {
+    "coverageThreshold": {
+      "global": {
+        "lines": 80,
+        "functions": 80,
+        "branches": 70
+      }
+    },
+    "coverageReporters": ["text", "lcov"]
+  }
+}

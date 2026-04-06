@@ -24,7 +24,7 @@ describe('POST /tasks', () => {
     const res = await request(app)
       .post('/tasks')
       .send({ title: 'Estudar GitHub Actions' });
-    expect(res.status).toBe(200); 
+    expect(res.status).toBe(201); 
     expect(res.body.title).toBe('Estudar GitHub Actions');
     expect(res.body.done).toBe(false);
     expect(res.body.id).toBeDefined();
